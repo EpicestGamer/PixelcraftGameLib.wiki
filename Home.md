@@ -14,5 +14,4 @@ All you have to do to use the `PixelApplication` class is to extend off of `Pixe
 
 * Loading without interrupting the render loop
 * Initialization of numerous appstates when loading.
-* Options to put things
 * A static `currentApplication` variable for use in scripting
