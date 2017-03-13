@@ -5,9 +5,9 @@ PixelCraft Game Library is a library to make games easier, currently only availa
 * [Using the main `PixelApplication` class](https://github.com/EpicestGamer/PixelcraftGameLib/wiki#using-the-main-pixelapplication-class)
 * [Creating a launcher](https://github.com/EpicestGamer/PixelcraftGameLib/wiki/Creating-a-Launcher)
 * [Loading a map](https://github.com/EpicestGamer/PixelcraftGameLib/wiki/Loading-a-map)
+* Using scripting
 * Creating interactable items
 * Creating dialogues
-* Using scripting
 
 ##Using the main `PixelApplication` class
 All you have to do to use the `PixelApplication` class is to extend off of `PixelApplication` instead of `SimpleApplication`, this gives you easy access to a couple things, such as
