@@ -1,4 +1,4 @@
-#How to make a Launcher
+# How to make a Launcher
 
 To start out you should make a main file, this will run your game. We will create a `AppSettings` object loading from a identifier for your game,
 
