@@ -9,7 +9,7 @@ PixelCraft Game Library is a library to make games easier, currently only availa
 * Creating interactable items
 * Creating dialogues
 
-##Using the main `PixelApplication` class
+## Using the main `PixelApplication` class
 All you have to do to use the `PixelApplication` class is to extend off of `PixelApplication` instead of `SimpleApplication`, this gives you easy access to a couple things, such as
 
 * Loading without interrupting the render loop
