@@ -5,7 +5,7 @@ To start out you should make a main file, this will run your game. We will creat
 So now we have something like this*:
 ```
  public static void main(String[] args) {
-  AppSettings settings = new AppSettings();
+  AppSettings settings = new AppSettings(true);
   try {
    settings.load("MyGameIdentifier");
   catch (BackingStoreException e) {
